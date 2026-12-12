@@ -181,12 +181,7 @@ For the staff panel (`/staff.html`). These are demo accounts only.
 
 ## Team
 
-- _Add member name_
-- _Add member name_
-- _Add member name_
+- Aldren Jamalod
+- Jayson Enriquez(Not Paid)
+- Richard Tubongbanua(Not Paid)
 
-## Acknowledgements
-
-Movie posters and titles belong to their respective owners and are used for demonstration only.
-
-© 2026 CineGo
